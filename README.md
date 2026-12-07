@@ -78,3 +78,7 @@
 
 - [`.gitignore`](./.gitignore): 公開対象Skillとリポジトリファイルの許可リスト
 - [`EXTERNAL_SKILLS.md`](./EXTERNAL_SKILLS.md): このディレクトリに共存する管理対象外Skillのカタログ
+
+## ライセンス
+
+[MIT](LICENSE)
