@@ -5,7 +5,11 @@
 !/.gitignore
 !/.ignore
 !/EXTERNAL_SKILLS.md
+!/LICENSE
 !/README.md
+!/.github/
+/.github/*
+!/.github/FUNDING.yml
 
 # Skills published from this repository
 !/architect-coding-plan/
