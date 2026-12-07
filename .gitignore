@@ -6,6 +6,9 @@
 !/.ignore
 !/EXTERNAL_SKILLS.md
 !/README.md
+!/.github/
+/.github/*
+!/.github/FUNDING.yml
 
 # Skills published from this repository
 !/architect-coding-plan/

@@ -4,6 +4,45 @@
 
 この作業ディレクトリには、リポジトリ管理の自作Skillだけでなく、Codexや他ツールがインストール・同期するSkillも共存します。ツール管理のSkillを誤って公開しないよう、`.gitignore` はルート直下をデフォルトで除外し、公開対象だけを明示的に許可する方式にしています。
 
+## 収録Skill
+
+各Skillの詳しい使い方は、ディレクトリ内の `SKILL.md` を参照してください。
+
+### 計画・実装
+
+| Skill | 内容 |
+| --- | --- |
+| [`architect-coding-plan`](./architect-coding-plan/) | Issueや要求を分析し、スコープ・実装ステップ・検証方針を定めた実装計画書を作る |
+| [`implement-tdd-flow`](./implement-tdd-flow/) | 承認済みの実装計画に従い、タスクをTDD（Red → Green → Refactor）で順に実装する |
+| [`coding-process`](./coding-process/) | 実装・レビュー修正・記録・コミット・実装解説までの各Skillを順番に実行する |
+| [`checkpoint`](./checkpoint/) | 実装・調査・レビューなどの節目で、進捗・根拠・詰まりを作業ログに追記する |
+
+### レビュー・修正
+
+| Skill | 内容 |
+| --- | --- |
+| [`code-review`](./code-review/) | Issueや差分に対し、重大な不具合・要件違反・セキュリティ・保守性の問題を優先してレビューする |
+| [`auto-fix`](./auto-fix/) | Multi-LLMのレビュー・修正ループでコードを自動修正する |
+| [`get-pr-review`](./get-pr-review/) | Pull Requestのレビューコメントを取得し、JSONで出力する |
+
+### Pull Request・Issue
+
+| Skill | 内容 |
+| --- | --- |
+| [`create-pull-request`](./create-pull-request/) | 変更差分と関連Issueからレビュワー向けのPR本文を作り、必要に応じてPRを作成する |
+| [`pull-request`](./pull-request/) | 背景・変更概要・検証結果・制約・レビュー観点をまとめたPRサマリーを作る |
+| [`pr-ready-code-explainer`](./pr-ready-code-explainer/) | 実装とレビューを終えた最終的な変更を、レビュワー向けに解説する |
+| [`spec-pr-writing`](./spec-pr-writing/) | 仕様書やPR説明文を、判断に必要な意味を保ったまま簡潔に整える |
+| [`report-and-close-issue`](./report-and-close-issue/) | 作業完了後に最終報告コメントを投稿し、Issueをcompletedでクローズする |
+
+### Digital Garden（Terrarium）
+
+| Skill | 内容 |
+| --- | --- |
+| [`garden-search`](./garden-search/) | Markdownのデジタルガーデンを、インデックス・front matter・wikilink・バックリンクをたどって段階的に探索する |
+| [`garden-auto-capture`](./garden-auto-capture/) | 会話や作業から、具体的な判断・比較・観察・失敗・未解決の問いをガーデンのInboxへ記録する |
+| [`garden-write-inbox`](./garden-write-inbox/) | ユーザーが承認した話題を、1トピック1件のシードノートとしてInboxへ保存する |
+
 ## 管理区分
 
 ### リポジトリ管理の自作Skill
